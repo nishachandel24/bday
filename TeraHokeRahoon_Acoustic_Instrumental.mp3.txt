@@ -1,0 +1,5 @@
+Placeholder: Please add your `TeraHokeRahoon_Acoustic_Instrumental.mp3` audio file here.
+
+This workspace cannot contain the generated MP3. Save the actual audio track with the exact filename `TeraHokeRahoon_Acoustic_Instrumental.mp3` in this folder so that the page will play it.
+
+If you have a different filename, update the <source> `src` attribute in `love_story_birthday.html`.
